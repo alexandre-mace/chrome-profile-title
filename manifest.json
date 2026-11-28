@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Profile Title",
+  "version": "1.0.0",
+  "description": "Préfixe le titre de chaque page par le nom du profil Chrome, pour reconnaître ses fenêtres dans le Dock et le menu Fenêtre.",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Nom de ce profil"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

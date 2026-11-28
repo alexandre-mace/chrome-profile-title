@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        width: 240px;
+        margin: 0;
+        padding: 12px;
+        font: 13px system-ui, sans-serif;
+      }
+      label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+      }
+      input {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 6px 8px;
+        font: inherit;
+      }
+      button {
+        margin-top: 8px;
+        padding: 6px 12px;
+        font: inherit;
+      }
+      p {
+        margin: 8px 0 0;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <form id="form">
+      <label for="name">Nom de ce profil</label>
+      <input id="name" placeholder="FEVE, Perso, Symbl…" autocomplete="off" autofocus />
+      <button type="submit">Enregistrer</button>
+      <p id="status"></p>
+    </form>
+    <script src="popup.js"></script>
+  </body>
+</html>
