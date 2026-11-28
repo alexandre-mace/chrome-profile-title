@@ -1,27 +1,34 @@
 # Profile Title
 
-Extension Chrome qui préfixe le titre de chaque page par le nom du profil (`[FEVE] Claude`),
-pour reconnaître ses fenêtres dans le menu du Dock et le menu Fenêtre. Chrome ne le fait
-pas : il n'ajoute le nom du profil qu'au titre lu par VoiceOver.
+A Chrome extension that prefixes every page title with the name of the Chrome profile
+(`[Work] Inbox`), so you can tell your windows apart in the macOS Dock menu and the Window
+menu. Chrome does not do it itself: it adds the profile name only to the title it exposes
+to screen readers.
 
-Le préfixe est remis à chaque changement de titre, ce qui le garde sur les applis web qui
-réécrivent le leur en cours de route. L'extension n'envoie rien nulle part et ne se met pas
-à jour toute seule.
+The prefix is put back every time the page changes its title, so it stays on web apps that
+rewrite theirs as you use them. The extension sends nothing anywhere and never updates
+itself: it runs the code in this folder and nothing else.
 
-## Installation, une fois par profil
+## Install, once per profile
 
-1. Ouvrir `chrome://extensions` et activer le **Mode développeur**, en haut à droite.
-2. Cliquer sur **Charger l'extension non empaquetée** et choisir ce dossier.
-3. Épingler l'icône de l'extension, cliquer dessus et taper le nom du profil.
+1. Open `chrome://extensions` and turn on **Developer mode**, top right.
+2. Click **Load unpacked** and pick this folder.
+3. Pin the extension's icon, click it and type the profile's name.
 
-Les onglets déjà ouverts prennent le préfixe sans rechargement.
+Tabs that are already open get the prefix without a reload.
 
-## Mise à jour
+## Update
 
-Après une modification du code, cliquer sur l'icône de rechargement de l'extension dans
-`chrome://extensions`, dans chaque profil.
+After changing the code, click the extension's reload icon in `chrome://extensions`, in
+each profile.
 
-## Limites
+## Limits
 
-Chrome interdit aux extensions les pages `chrome://`, le Nouvel onglet, le Chrome Web Store
-et le lecteur PDF : une fenêtre dont l'onglet actif est l'une d'elles garde son titre normal.
+Chrome keeps extensions out of `chrome://` pages, the New Tab page, the Chrome Web Store and
+the PDF viewer: a window whose active tab is one of them keeps its usual title.
+
+The popup is in French.
+
+## License
+
+[MIT](LICENSE)
